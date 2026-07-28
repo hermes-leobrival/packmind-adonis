@@ -1,0 +1,44 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "adonisrc.ts",
+    "app/controllers/**/*.ts",
+    "app/modules/*/public.ts",
+    "bin/*.ts",
+    "config/*.ts",
+    "database/migrations/**/*.ts",
+    "database/schema_rules.ts",
+    "resources/js/**/*.js",
+    "tests/bootstrap.ts",
+    "tests/**/*.spec.ts"
+  ],
+  "project": [
+    "**/*.{ts,js}",
+    "!.adonisjs/**",
+    "!build/**",
+    "!node_modules/**",
+    "!public/assets/**",
+    "!tmp/**"
+  ],
+  "paths": {
+    "#controllers/*": ["app/controllers/*.ts"],
+    "#exceptions/*": ["app/exceptions/*.ts"],
+    "#models/*": ["app/models/*.ts"],
+    "#modules/*": ["app/modules/*.ts"],
+    "#mails/*": ["app/mails/*.ts"],
+    "#services/*": ["app/services/*.ts"],
+    "#listeners/*": ["app/listeners/*.ts"],
+    "#generated/*": [".adonisjs/server/*.ts"],
+    "#events/*": ["app/events/*.ts"],
+    "#middleware/*": ["app/middleware/*.ts"],
+    "#validators/*": ["app/validators/*.ts"],
+    "#providers/*": ["providers/*.ts"],
+    "#policies/*": ["app/policies/*.ts"],
+    "#abilities/*": ["app/abilities/*.ts"],
+    "#database/*": ["database/*.ts"],
+    "#tests/*": ["tests/*.ts"],
+    "#start/*": ["start/*.ts"],
+    "#config/*": ["config/*.ts"]
+  },
+  "ignoreDependencies": ["better-sqlite3", "hot-hook"]
+}
