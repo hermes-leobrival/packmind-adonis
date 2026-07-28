@@ -12,6 +12,8 @@ node_modules/
 qa-test/
 qa-tmp/
 specs/
+!apps/adonis/specs/
+!apps/adonis/specs/**
 dist/
 docs/
 tmp/
