@@ -1,0 +1,5 @@
+{
+  "consumer": "frontend",
+  "manifest": "./manifest.json",
+  "routeSelection": { "evidenceCategory": "oss" }
+}
