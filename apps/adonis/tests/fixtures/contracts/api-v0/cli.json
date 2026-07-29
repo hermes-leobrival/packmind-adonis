@@ -1,0 +1,5 @@
+{
+  "consumer": "cli",
+  "manifest": "./manifest.json",
+  "routeSelection": { "evidenceCategory": "oss" }
+}

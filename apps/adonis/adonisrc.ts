@@ -87,6 +87,11 @@ export default defineConfig({
         timeout: 2000,
       },
       {
+        files: ['tests/architecture/**/*.spec.ts'],
+        name: 'architecture',
+        timeout: 5000,
+      },
+      {
         files: ['tests/functional/**/*.spec.ts'],
         name: 'functional',
         timeout: 30000,

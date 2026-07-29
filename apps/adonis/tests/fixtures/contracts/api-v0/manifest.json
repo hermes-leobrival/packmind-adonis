@@ -1,0 +1,4660 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "apps/adonis/scripts/generate_legacy_route_manifest.mjs",
+  "source": {
+    "repository": "https://github.com/PackmindHub/packmind",
+    "commit": "a57245578772861ba39c371415e7c74dd2148ecb",
+    "edition": "oss",
+    "routingSource": "apps/api/src/app/app.module.ts"
+  },
+  "unknownPolicy": "Values not statically deducible from OSS source are explicitly marked unknown; absent inputs are marked absent.",
+  "handlers": [
+    {
+      "id": "AppController.getData",
+      "legacyController": "app.controller.ts#AppController.getData",
+      "method": "GET",
+      "declaredPaths": ["/"]
+    },
+    {
+      "id": "AppController.healthcheck",
+      "legacyController": "app.controller.ts#AppController.healthcheck",
+      "method": "GET",
+      "declaredPaths": ["/healthcheck"]
+    },
+    {
+      "id": "AuthController.activateAccount",
+      "legacyController": "auth/auth.controller.ts#AuthController.activateAccount",
+      "method": "POST",
+      "declaredPaths": ["/auth/activate/:token"]
+    },
+    {
+      "id": "AuthController.checkEmailAvailability",
+      "legacyController": "auth/auth.controller.ts#AuthController.checkEmailAvailability",
+      "method": "POST",
+      "declaredPaths": ["/auth/check-email-availability"]
+    },
+    {
+      "id": "AuthController.createCliLoginCode",
+      "legacyController": "auth/auth.controller.ts#AuthController.createCliLoginCode",
+      "method": "POST",
+      "declaredPaths": ["/auth/cli-login-code"]
+    },
+    {
+      "id": "AuthController.exchangeCliLoginCode",
+      "legacyController": "auth/auth.controller.ts#AuthController.exchangeCliLoginCode",
+      "method": "POST",
+      "declaredPaths": ["/auth/cli-login-exchange"]
+    },
+    {
+      "id": "AuthController.generateApiKey",
+      "legacyController": "auth/auth.controller.ts#AuthController.generateApiKey",
+      "method": "POST",
+      "declaredPaths": ["/auth/api-key/generate"]
+    },
+    {
+      "id": "AuthController.getCurrentApiKey",
+      "legacyController": "auth/auth.controller.ts#AuthController.getCurrentApiKey",
+      "method": "GET",
+      "declaredPaths": ["/auth/api-key/current"]
+    },
+    {
+      "id": "AuthController.getMe",
+      "legacyController": "auth/auth.controller.ts#AuthController.getMe",
+      "method": "GET",
+      "declaredPaths": ["/auth/me"]
+    },
+    {
+      "id": "AuthController.getSocialProviders",
+      "legacyController": "auth/auth.controller.ts#AuthController.getSocialProviders",
+      "method": "GET",
+      "declaredPaths": ["/auth/social/providers"]
+    },
+    {
+      "id": "AuthController.requestPasswordReset",
+      "legacyController": "auth/auth.controller.ts#AuthController.requestPasswordReset",
+      "method": "POST",
+      "declaredPaths": ["/auth/forgot-password"]
+    },
+    {
+      "id": "AuthController.resetPassword",
+      "legacyController": "auth/auth.controller.ts#AuthController.resetPassword",
+      "method": "POST",
+      "declaredPaths": ["/auth/reset-password"]
+    },
+    {
+      "id": "AuthController.selectOrganization",
+      "legacyController": "auth/auth.controller.ts#AuthController.selectOrganization",
+      "method": "POST",
+      "declaredPaths": ["/auth/selectOrganization"]
+    },
+    {
+      "id": "AuthController.signIn",
+      "legacyController": "auth/auth.controller.ts#AuthController.signIn",
+      "method": "POST",
+      "declaredPaths": ["/auth/signin"]
+    },
+    {
+      "id": "AuthController.signOut",
+      "legacyController": "auth/auth.controller.ts#AuthController.signOut",
+      "method": "POST",
+      "declaredPaths": ["/auth/signout"]
+    },
+    {
+      "id": "AuthController.signUp",
+      "legacyController": "auth/auth.controller.ts#AuthController.signUp",
+      "method": "POST",
+      "declaredPaths": ["/auth/signup"]
+    },
+    {
+      "id": "AuthController.socialAuthorize",
+      "legacyController": "auth/auth.controller.ts#AuthController.socialAuthorize",
+      "method": "GET",
+      "declaredPaths": ["/auth/social/authorize/:provider"]
+    },
+    {
+      "id": "AuthController.socialCallback",
+      "legacyController": "auth/auth.controller.ts#AuthController.socialCallback",
+      "method": "GET",
+      "declaredPaths": ["/auth/social/callback"]
+    },
+    {
+      "id": "AuthController.updateProfile",
+      "legacyController": "auth/auth.controller.ts#AuthController.updateProfile",
+      "method": "PATCH",
+      "declaredPaths": ["/auth/profile"]
+    },
+    {
+      "id": "AuthController.validateInvitation",
+      "legacyController": "auth/auth.controller.ts#AuthController.validateInvitation",
+      "method": "GET",
+      "declaredPaths": ["/auth/validate-invitation/:token"]
+    },
+    {
+      "id": "AuthController.validatePasswordResetToken",
+      "legacyController": "auth/auth.controller.ts#AuthController.validatePasswordResetToken",
+      "method": "GET",
+      "declaredPaths": ["/auth/validate-password-reset/:token"]
+    },
+    {
+      "id": "DeploymentsController.getDashboardKpi",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDashboardKpi",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/dashboard/kpi"]
+    },
+    {
+      "id": "DeploymentsController.getDashboardNonLive",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDashboardNonLive",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/dashboard/non-live"]
+    },
+    {
+      "id": "DeploymentsController.getDeploymentCommand",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentCommand",
+      "method": "GET",
+      "declaredPaths": [
+        "/organizations/:orgId/deployments/recipe/:id",
+        "/organizations/:orgId/deployments/command/:id"
+      ]
+    },
+    {
+      "id": "DeploymentsController.getDeploymentsByPackageId",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentsByPackageId",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/package/:id"]
+    },
+    {
+      "id": "DeploymentsController.getDistributionsByCommandId",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByCommandId",
+      "method": "GET",
+      "declaredPaths": [
+        "/organizations/:orgId/deployments/distributions/recipe/:id",
+        "/organizations/:orgId/deployments/distributions/command/:id"
+      ]
+    },
+    {
+      "id": "DeploymentsController.getDistributionsBySkillId",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsBySkillId",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/distributions/skill/:id"]
+    },
+    {
+      "id": "DeploymentsController.getDistributionsByStandardId",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByStandardId",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/distributions/standard/:id"]
+    },
+    {
+      "id": "DeploymentsController.getRenderModeConfiguration",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getRenderModeConfiguration",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/renderModeConfiguration"]
+    },
+    {
+      "id": "DeploymentsController.getSpaceOverview",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getSpaceOverview",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/spaces/:spaceId/overview"]
+    },
+    {
+      "id": "DeploymentsController.listDriftedPackagesByOrg",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.listDriftedPackagesByOrg",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/governance/drifted-packages"]
+    },
+    {
+      "id": "DeploymentsController.notifyArtefactsDistribution",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.notifyArtefactsDistribution",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/deployments/notify-artifacts-distribution"]
+    },
+    {
+      "id": "DeploymentsController.notifyDistribution",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.notifyDistribution",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/deployments"]
+    },
+    {
+      "id": "DeploymentsController.publishCommands",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishCommands",
+      "method": "POST",
+      "declaredPaths": [
+        "/organizations/:orgId/deployments/recipes/publish",
+        "/organizations/:orgId/deployments/commands/publish"
+      ]
+    },
+    {
+      "id": "DeploymentsController.publishPackages",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishPackages",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/deployments/packages/publish"]
+    },
+    {
+      "id": "DeploymentsController.publishStandards",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishStandards",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/deployments/standards/publish"]
+    },
+    {
+      "id": "DeploymentsController.removePackageFromTargets",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.removePackageFromTargets",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/deployments/packages/:packageId/distributions"]
+    },
+    {
+      "id": "DeploymentsController.updateRenderModeConfiguration",
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.updateRenderModeConfiguration",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/deployments/renderModeConfiguration"]
+    },
+    {
+      "id": "GitProvidersController.addGitProvider",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.addGitProvider",
+      "method": "PUT",
+      "declaredPaths": ["/organizations/:orgId/git/providers"]
+    },
+    {
+      "id": "GitProvidersController.addRepositoryToProvider",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.addRepositoryToProvider",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/git/providers/:id/repositories"]
+    },
+    {
+      "id": "GitProvidersController.checkBranchExists",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.checkBranchExists",
+      "method": "GET",
+      "declaredPaths": [
+        "/organizations/:orgId/git/providers/:id/repos/:owner/:repo/branches/:branch/exists"
+      ]
+    },
+    {
+      "id": "GitProvidersController.checkProviderAuth",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.checkProviderAuth",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/providers/:id/check-auth"]
+    },
+    {
+      "id": "GitProvidersController.completeGithubAppInstall",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.completeGithubAppInstall",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/git/providers/github/app/callback"]
+    },
+    {
+      "id": "GitProvidersController.completeGithubAppManifest",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.completeGithubAppManifest",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/git/providers/github/app/manifest-callback"]
+    },
+    {
+      "id": "GitProvidersController.deleteGitProvider",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.deleteGitProvider",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/git/providers/:id"]
+    },
+    {
+      "id": "GitProvidersController.getGithubAppInstallUrl",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppInstallUrl",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/providers/github/app/install-url"]
+    },
+    {
+      "id": "GitProvidersController.getGithubAppManifest",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppManifest",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/providers/github/app/manifest"]
+    },
+    {
+      "id": "GitProvidersController.getGithubAppStatus",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppStatus",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/providers/github/app/status"]
+    },
+    {
+      "id": "GitProvidersController.listAvailableRepos",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.listAvailableRepos",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/providers/:id/available-repos"]
+    },
+    {
+      "id": "GitProvidersController.listProviders",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.listProviders",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/providers"]
+    },
+    {
+      "id": "GitProvidersController.removeRepositoryFromProvider",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.removeRepositoryFromProvider",
+      "method": "DELETE",
+      "declaredPaths": [
+        "/organizations/:orgId/git/providers/:providerId/repositories/:repositoryId"
+      ]
+    },
+    {
+      "id": "GitProvidersController.revokeGithubApp",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.revokeGithubApp",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/git/providers/github/app"]
+    },
+    {
+      "id": "GitProvidersController.updateGitProvider",
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.updateGitProvider",
+      "method": "PUT",
+      "declaredPaths": ["/organizations/:orgId/git/providers/:id"]
+    },
+    {
+      "id": "GitRepositoriesController.addGitRepo",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.addGitRepo",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/git/repositories"]
+    },
+    {
+      "id": "GitRepositoriesController.checkDirectoryExistence",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.checkDirectoryExistence",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/git/repositories/:id/check-directory-existence"]
+    },
+    {
+      "id": "GitRepositoriesController.getAvailableRemoteDirectories",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getAvailableRemoteDirectories",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/repositories/:id/available-remote-directories"]
+    },
+    {
+      "id": "GitRepositoriesController.getOrganizationRepositories",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getOrganizationRepositories",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/repositories"]
+    },
+    {
+      "id": "GitRepositoriesController.getRepositoryById",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getRepositoryById",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/repositories/:id"]
+    },
+    {
+      "id": "GitRepositoriesController.getTrackedRepository",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getTrackedRepository",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/repositories/tracked-repository"]
+    },
+    {
+      "id": "GitRepositoriesController.listReposByProvider",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.listReposByProvider",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/git/repositories/provider/:providerId"]
+    },
+    {
+      "id": "GitRepositoriesController.setTrackedRepository",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.setTrackedRepository",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/git/repositories/tracked-repository"]
+    },
+    {
+      "id": "GitRepositoriesController.updateTrackedBranch",
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.updateTrackedBranch",
+      "method": "PUT",
+      "declaredPaths": ["/organizations/:orgId/git/repositories/tracked-repository"]
+    },
+    {
+      "id": "LlmController.getAvailableProviders",
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.getAvailableProviders",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/llm/providers"]
+    },
+    {
+      "id": "LlmController.getConfiguration",
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.getConfiguration",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/llm/configuration"]
+    },
+    {
+      "id": "LlmController.getModels",
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.getModels",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/llm/get-models"]
+    },
+    {
+      "id": "LlmController.saveConfiguration",
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.saveConfiguration",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/llm/configuration"]
+    },
+    {
+      "id": "LlmController.testConnection",
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.testConnection",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/llm/test-connection"]
+    },
+    {
+      "id": "LlmController.testSavedConfiguration",
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.testSavedConfiguration",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/llm/configuration/test"]
+    },
+    {
+      "id": "OrganizationsController.createOrganization",
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.createOrganization",
+      "method": "POST",
+      "declaredPaths": ["/organizations"]
+    },
+    {
+      "id": "OrganizationsController.getContentByVersions",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getContentByVersions",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/content-by-versions"]
+    },
+    {
+      "id": "OrganizationsController.getDeployedContent",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getDeployedContent",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/deployed-content"]
+    },
+    {
+      "id": "OrganizationsController.getOrganizationByName",
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.getOrganizationByName",
+      "method": "GET",
+      "declaredPaths": ["/organizations/by-name/:name"]
+    },
+    {
+      "id": "OrganizationsController.getOrganizationInfo",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getOrganizationInfo",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId"]
+    },
+    {
+      "id": "OrganizationsController.getPackageSummary",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getPackageSummary",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/packages/:slug"]
+    },
+    {
+      "id": "OrganizationsController.getUserOrganizations",
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.getUserOrganizations",
+      "method": "GET",
+      "declaredPaths": ["/organizations"]
+    },
+    {
+      "id": "OrganizationsController.installPackages",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.installPackages",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/install"]
+    },
+    {
+      "id": "OrganizationsController.listPackages",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.listPackages",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/packages"]
+    },
+    {
+      "id": "OrganizationsController.listUserSpaces",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.listUserSpaces",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/user-spaces"]
+    },
+    {
+      "id": "OrganizationsController.pullAllContent",
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.pullAllContent",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/pull"]
+    },
+    {
+      "id": "OrganizationsController.renameOrganization",
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.renameOrganization",
+      "method": "PATCH",
+      "declaredPaths": ["/organizations/:orgId/name"]
+    },
+    {
+      "id": "OrganizationSkillsController.getDefaultSkills",
+      "legacyController": "organizations/skills/skills.controller.ts#OrganizationSkillsController.getDefaultSkills",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/skills/default"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.createCommand",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.createCommand",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.deleteCommand",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommand",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes/:id"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.deleteCommandsBatch",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommandsBatch",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.getCommandById",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandById",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes/:id"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.getCommandLatestVersion",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandLatestVersion",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes/:id/latest-version"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.getCommands",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommands",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.getCommandVersionsById",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandVersionsById",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes/:id/versions"]
+    },
+    {
+      "id": "OrganizationsSpacesCommandsController.updateCommand",
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.updateCommand",
+      "method": "PATCH",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/recipes/:id"]
+    },
+    {
+      "id": "OrganizationsSpacesController.getSpaceBySlug",
+      "legacyController": "organizations/spaces/spaces.controller.ts#OrganizationsSpacesController.getSpaceBySlug",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:slug"]
+    },
+    {
+      "id": "OrganizationsSpacesController.listSpaces",
+      "legacyController": "organizations/spaces/spaces.controller.ts#OrganizationsSpacesController.listSpaces",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.addArtefactsToPackage",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.addArtefactsToPackage",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages/:packageId/add-artifacts"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.createPackage",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.createPackage",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.deletePackage",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.deletePackage",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages/:packageId"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.deletePackagesBatch",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.deletePackagesBatch",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.getPackageById",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackageById",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages/:packageId"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.getPackages",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackages",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.getPackageSummaryBySlug",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackageSummaryBySlug",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages/summary/:slug"]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.removeArtefactsFromPackage",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.removeArtefactsFromPackage",
+      "method": "POST",
+      "declaredPaths": [
+        "/organizations/:orgId/spaces/:spaceId/packages/:packageId/remove-artifacts"
+      ]
+    },
+    {
+      "id": "OrganizationsSpacesPackagesController.updatePackage",
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.updatePackage",
+      "method": "PATCH",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/packages/:packageId"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.deleteSkill",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.deleteSkill",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/:skillId"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.deleteSkillsBatch",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.deleteSkillsBatch",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/delete"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.downloadSkillZipForAgent",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.downloadSkillZipForAgent",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/:skillId/download/:agent"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.getSkillLatestVersion",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillLatestVersion",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/:skillId/latest-version"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.getSkills",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkills",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.getSkillVersions",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillVersions",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/:skillId/versions"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.getSkillWithFiles",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillWithFiles",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/:slug"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.getSkillWithFilesById",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillWithFilesById",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/:skillId/detail"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.updateSkillFile",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.updateSkillFile",
+      "method": "PATCH",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/:skillId/file"]
+    },
+    {
+      "id": "OrganizationsSpacesSkillsController.uploadSkill",
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.uploadSkill",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/skills/upload"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.createStandard",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.createStandard",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.createStandardSamples",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.createStandardSamples",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards/samples"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.deleteStandard",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.deleteStandard",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards/:standardId"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.deleteStandardsBatch",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.deleteStandardsBatch",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.getStandardById",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardById",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards/:standardId"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.getStandardLatestVersion",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardLatestVersion",
+      "method": "GET",
+      "declaredPaths": [
+        "/organizations/:orgId/spaces/:spaceId/standards/:standardId/latest-version"
+      ]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.getStandards",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandards",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.getStandardVersions",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardVersions",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards/:standardId/versions"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsController.updateStandard",
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.updateStandard",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards/:standardId"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsRulesController.createRuleExample",
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.createRuleExample",
+      "method": "POST",
+      "declaredPaths": [
+        "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples"
+      ]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsRulesController.deleteRuleExample",
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.deleteRuleExample",
+      "method": "DELETE",
+      "declaredPaths": [
+        "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples/:exampleId"
+      ]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsRulesController.getRuleExamples",
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.getRuleExamples",
+      "method": "GET",
+      "declaredPaths": [
+        "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples"
+      ]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsRulesController.getRulesByStandardId",
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.getRulesByStandardId",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules"]
+    },
+    {
+      "id": "OrganizationsSpacesStandardsRulesController.updateRuleExample",
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.updateRuleExample",
+      "method": "PUT",
+      "declaredPaths": [
+        "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples/:exampleId"
+      ]
+    },
+    {
+      "id": "PlaybookController.apply",
+      "legacyController": "organizations/playbook/playbook.controller.ts#PlaybookController.apply",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/playbook/apply"]
+    },
+    {
+      "id": "PluginsController.render",
+      "legacyController": "organizations/plugins/plugins.controller.ts#PluginsController.render",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/plugins/render"]
+    },
+    {
+      "id": "PluginsController.trackDeleted",
+      "legacyController": "organizations/plugins/plugins.controller.ts#PluginsController.trackDeleted",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/plugins/track-deleted"]
+    },
+    {
+      "id": "SpaceMembersController.addMembers",
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.addMembers",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/members"]
+    },
+    {
+      "id": "SpaceMembersController.listMembers",
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.listMembers",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/members"]
+    },
+    {
+      "id": "SpaceMembersController.removeMember",
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.removeMember",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/members/:targetUserId"]
+    },
+    {
+      "id": "SpaceMembersController.updateMemberRole",
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.updateMemberRole",
+      "method": "PATCH",
+      "declaredPaths": ["/organizations/:orgId/spaces/:spaceId/members/:targetUserId"]
+    },
+    {
+      "id": "SSEController.streamEvents",
+      "legacyController": "sse/sse.controller.ts#SSEController.streamEvents",
+      "method": "GET",
+      "declaredPaths": ["/sse/stream"]
+    },
+    {
+      "id": "SSEController.subscribe",
+      "legacyController": "sse/sse.controller.ts#SSEController.subscribe",
+      "method": "POST",
+      "declaredPaths": ["/sse/subscribe"]
+    },
+    {
+      "id": "SSEController.unsubscribe",
+      "legacyController": "sse/sse.controller.ts#SSEController.unsubscribe",
+      "method": "POST",
+      "declaredPaths": ["/sse/unsubscribe"]
+    },
+    {
+      "id": "TargetsController.addTarget",
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.addTarget",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/deployments/targets"]
+    },
+    {
+      "id": "TargetsController.deleteTarget",
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.deleteTarget",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/deployments/targets/:targetId"]
+    },
+    {
+      "id": "TargetsController.getTargetsByOrganization",
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.getTargetsByOrganization",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/targets"]
+    },
+    {
+      "id": "TargetsController.getTargetsByRepository",
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.getTargetsByRepository",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/deployments/targets/repository/:owner/:repo"]
+    },
+    {
+      "id": "TargetsController.updateTarget",
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.updateTarget",
+      "method": "PATCH",
+      "declaredPaths": ["/organizations/:orgId/deployments/targets/:targetId"]
+    },
+    {
+      "id": "UsersController.changeUserRole",
+      "legacyController": "organizations/users/users.controller.ts#UsersController.changeUserRole",
+      "method": "PATCH",
+      "declaredPaths": ["/organizations/:orgId/users/:userId/role"]
+    },
+    {
+      "id": "UsersController.getOrganizationUsers",
+      "legacyController": "organizations/users/users.controller.ts#UsersController.getOrganizationUsers",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/users"]
+    },
+    {
+      "id": "UsersController.getUserStatuses",
+      "legacyController": "organizations/users/users.controller.ts#UsersController.getUserStatuses",
+      "method": "GET",
+      "declaredPaths": ["/organizations/:orgId/users/statuses"]
+    },
+    {
+      "id": "UsersController.inviteUsers",
+      "legacyController": "organizations/users/users.controller.ts#UsersController.inviteUsers",
+      "method": "POST",
+      "declaredPaths": ["/organizations/:orgId/users/invite"]
+    },
+    {
+      "id": "UsersController.removeUser",
+      "legacyController": "organizations/users/users.controller.ts#UsersController.removeUser",
+      "method": "DELETE",
+      "declaredPaths": ["/organizations/:orgId/users/:userId"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-001",
+      "handlerId": "AppController.getData",
+      "method": "GET",
+      "path": "/",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "app.controller.ts#AppController.getData",
+      "issue": 20,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "app.controller.ts#AppController.getData" }
+    },
+    {
+      "id": "route-002",
+      "handlerId": "AppController.healthcheck",
+      "method": "GET",
+      "path": "/healthcheck",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "app.controller.ts#AppController.healthcheck",
+      "issue": 20,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "app.controller.ts#AppController.healthcheck" }
+    },
+    {
+      "id": "route-003",
+      "handlerId": "SSEController.streamEvents",
+      "method": "GET",
+      "path": "/sse/stream",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "unknown", "values": [] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "sse/sse.controller.ts#SSEController.streamEvents",
+      "issue": 20,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "sse/sse.controller.ts#SSEController.streamEvents"
+      }
+    },
+    {
+      "id": "route-004",
+      "handlerId": "SSEController.subscribe",
+      "method": "POST",
+      "path": "/sse/subscribe",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "SubscribeDto" } },
+      "legacyController": "sse/sse.controller.ts#SSEController.subscribe",
+      "issue": 20,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "sse/sse.controller.ts#SSEController.subscribe" }
+    },
+    {
+      "id": "route-005",
+      "handlerId": "SSEController.unsubscribe",
+      "method": "POST",
+      "path": "/sse/unsubscribe",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "UnsubscribeDto" } },
+      "legacyController": "sse/sse.controller.ts#SSEController.unsubscribe",
+      "issue": 20,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "sse/sse.controller.ts#SSEController.unsubscribe" }
+    },
+    {
+      "id": "route-006",
+      "handlerId": "AuthController.signUp",
+      "method": "POST",
+      "path": "/auth/signup",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "SignUpWithOrganizationCommand" }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.signUp",
+      "issue": 21,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "auth/auth.controller.ts#AuthController.signUp" }
+    },
+    {
+      "id": "route-007",
+      "handlerId": "AuthController.checkEmailAvailability",
+      "method": "POST",
+      "path": "/auth/check-email-availability",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "CheckEmailAvailabilityCommand" }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.checkEmailAvailability",
+      "issue": 21,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.checkEmailAvailability"
+      }
+    },
+    {
+      "id": "route-008",
+      "handlerId": "AuthController.signIn",
+      "method": "POST",
+      "path": "/auth/signin",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "SignInUserCommand" } },
+      "legacyController": "auth/auth.controller.ts#AuthController.signIn",
+      "issue": 21,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "auth/auth.controller.ts#AuthController.signIn" }
+    },
+    {
+      "id": "route-009",
+      "handlerId": "AuthController.signOut",
+      "method": "POST",
+      "path": "/auth/signout",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.signOut",
+      "issue": 22,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "auth/auth.controller.ts#AuthController.signOut" }
+    },
+    {
+      "id": "route-010",
+      "handlerId": "AuthController.selectOrganization",
+      "method": "POST",
+      "path": "/auth/selectOrganization",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "SelectOrganizationCommand" }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.selectOrganization",
+      "issue": 22,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.selectOrganization"
+      }
+    },
+    {
+      "id": "route-011",
+      "handlerId": "AuthController.getMe",
+      "method": "GET",
+      "path": "/auth/me",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200, 401] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.getMe",
+      "issue": 22,
+      "aliasOf": null,
+      "evidence": { "category": "oss", "source": "auth/auth.controller.ts#AuthController.getMe" }
+    },
+    {
+      "id": "route-012",
+      "handlerId": "AuthController.updateProfile",
+      "method": "PATCH",
+      "path": "/auth/profile",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ displayName?: string | null }" }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.updateProfile",
+      "issue": 22,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.updateProfile"
+      }
+    },
+    {
+      "id": "route-013",
+      "handlerId": "AuthController.validateInvitation",
+      "method": "GET",
+      "path": "/auth/validate-invitation/:token",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.validateInvitation",
+      "issue": 23,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.validateInvitation"
+      }
+    },
+    {
+      "id": "route-014",
+      "handlerId": "AuthController.activateAccount",
+      "method": "POST",
+      "path": "/auth/activate/:token",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "{ password: string }" } },
+      "legacyController": "auth/auth.controller.ts#AuthController.activateAccount",
+      "issue": 23,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.activateAccount"
+      }
+    },
+    {
+      "id": "route-015",
+      "handlerId": "AuthController.requestPasswordReset",
+      "method": "POST",
+      "path": "/auth/forgot-password",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "RequestPasswordResetCommand" }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.requestPasswordReset",
+      "issue": 24,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.requestPasswordReset"
+      }
+    },
+    {
+      "id": "route-016",
+      "handlerId": "AuthController.validatePasswordResetToken",
+      "method": "GET",
+      "path": "/auth/validate-password-reset/:token",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.validatePasswordResetToken",
+      "issue": 24,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.validatePasswordResetToken"
+      }
+    },
+    {
+      "id": "route-017",
+      "handlerId": "AuthController.resetPassword",
+      "method": "POST",
+      "path": "/auth/reset-password",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ token: string; password: string }" }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.resetPassword",
+      "issue": 24,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.resetPassword"
+      }
+    },
+    {
+      "id": "route-018",
+      "handlerId": "AuthController.generateApiKey",
+      "method": "POST",
+      "path": "/auth/api-key/generate",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.generateApiKey",
+      "issue": 25,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.generateApiKey"
+      }
+    },
+    {
+      "id": "route-019",
+      "handlerId": "AuthController.getCurrentApiKey",
+      "method": "GET",
+      "path": "/auth/api-key/current",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.getCurrentApiKey",
+      "issue": 25,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.getCurrentApiKey"
+      }
+    },
+    {
+      "id": "route-020",
+      "handlerId": "AuthController.createCliLoginCode",
+      "method": "POST",
+      "path": "/auth/cli-login-code",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.createCliLoginCode",
+      "issue": 25,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.createCliLoginCode"
+      }
+    },
+    {
+      "id": "route-021",
+      "handlerId": "AuthController.exchangeCliLoginCode",
+      "method": "POST",
+      "path": "/auth/cli-login-exchange",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "ExchangeCliLoginCodeCommand" }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.exchangeCliLoginCode",
+      "issue": 25,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.exchangeCliLoginCode"
+      }
+    },
+    {
+      "id": "route-022",
+      "handlerId": "AuthController.getSocialProviders",
+      "method": "GET",
+      "path": "/auth/social/providers",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.getSocialProviders",
+      "issue": 26,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.getSocialProviders"
+      }
+    },
+    {
+      "id": "route-023",
+      "handlerId": "AuthController.socialAuthorize",
+      "method": "GET",
+      "path": "/auth/social/authorize/:provider",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "unknown", "values": [] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "auth/auth.controller.ts#AuthController.socialAuthorize",
+      "issue": 26,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.socialAuthorize"
+      }
+    },
+    {
+      "id": "route-024",
+      "handlerId": "AuthController.socialCallback",
+      "method": "GET",
+      "path": "/auth/social/callback",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "unknown", "values": [] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": {
+        "query": [
+          { "name": "code", "type": "string" },
+          { "name": "state", "type": "string" }
+        ],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "auth/auth.controller.ts#AuthController.socialCallback",
+      "issue": 26,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "auth/auth.controller.ts#AuthController.socialCallback"
+      }
+    },
+    {
+      "id": "route-025",
+      "handlerId": "OrganizationsController.getUserOrganizations",
+      "method": "GET",
+      "path": "/organizations",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.getUserOrganizations",
+      "issue": 27,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "accounts/organizations/organizations.controller.ts#OrganizationsController.getUserOrganizations"
+      }
+    },
+    {
+      "id": "route-026",
+      "handlerId": "OrganizationsController.getOrganizationByName",
+      "method": "GET",
+      "path": "/organizations/by-name/:name",
+      "auth": { "mode": "public", "mechanisms": [], "organizationGuard": false },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.getOrganizationByName",
+      "issue": 27,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "accounts/organizations/organizations.controller.ts#OrganizationsController.getOrganizationByName"
+      }
+    },
+    {
+      "id": "route-027",
+      "handlerId": "OrganizationsController.createOrganization",
+      "method": "POST",
+      "path": "/organizations",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "{ name: string }" } },
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.createOrganization",
+      "issue": 27,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "accounts/organizations/organizations.controller.ts#OrganizationsController.createOrganization"
+      }
+    },
+    {
+      "id": "route-028",
+      "handlerId": "OrganizationsController.renameOrganization",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/name",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "{ name: string }" } },
+      "legacyController": "accounts/organizations/organizations.controller.ts#OrganizationsController.renameOrganization",
+      "issue": 27,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "accounts/organizations/organizations.controller.ts#OrganizationsController.renameOrganization"
+      }
+    },
+    {
+      "id": "route-029",
+      "handlerId": "UsersController.getUserStatuses",
+      "method": "GET",
+      "path": "/organizations/:orgId/users/statuses",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/users/users.controller.ts#UsersController.getUserStatuses",
+      "issue": 28,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/users/users.controller.ts#UsersController.getUserStatuses"
+      }
+    },
+    {
+      "id": "route-030",
+      "handlerId": "UsersController.getOrganizationUsers",
+      "method": "GET",
+      "path": "/organizations/:orgId/users",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/users/users.controller.ts#UsersController.getOrganizationUsers",
+      "issue": 28,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/users/users.controller.ts#UsersController.getOrganizationUsers"
+      }
+    },
+    {
+      "id": "route-031",
+      "handlerId": "UsersController.changeUserRole",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/users/:userId/role",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "UserOrganizationRole" } },
+      "legacyController": "organizations/users/users.controller.ts#UsersController.changeUserRole",
+      "issue": 28,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/users/users.controller.ts#UsersController.changeUserRole"
+      }
+    },
+    {
+      "id": "route-032",
+      "handlerId": "UsersController.inviteUsers",
+      "method": "POST",
+      "path": "/organizations/:orgId/users/invite",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ emails: string[]; role: UserOrganizationRole }" }
+      },
+      "legacyController": "organizations/users/users.controller.ts#UsersController.inviteUsers",
+      "issue": 28,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/users/users.controller.ts#UsersController.inviteUsers"
+      }
+    },
+    {
+      "id": "route-033",
+      "handlerId": "UsersController.removeUser",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/users/:userId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/users/users.controller.ts#UsersController.removeUser",
+      "issue": 28,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/users/users.controller.ts#UsersController.removeUser"
+      }
+    },
+    {
+      "id": "route-034",
+      "handlerId": "OrganizationsSpacesController.listSpaces",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/spaces.controller.ts#OrganizationsSpacesController.listSpaces",
+      "issue": 29,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/spaces.controller.ts#OrganizationsSpacesController.listSpaces"
+      }
+    },
+    {
+      "id": "route-035",
+      "handlerId": "OrganizationsSpacesController.getSpaceBySlug",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:slug",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": false
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/spaces.controller.ts#OrganizationsSpacesController.getSpaceBySlug",
+      "issue": 29,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/spaces.controller.ts#OrganizationsSpacesController.getSpaceBySlug"
+      }
+    },
+    {
+      "id": "route-036",
+      "handlerId": "SpaceMembersController.listMembers",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/members",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.listMembers",
+      "issue": 30,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/members/members.controller.ts#SpaceMembersController.listMembers"
+      }
+    },
+    {
+      "id": "route-037",
+      "handlerId": "SpaceMembersController.addMembers",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/members",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{ members: Array<{ userId: string; role: string }> }"
+        }
+      },
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.addMembers",
+      "issue": 30,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/members/members.controller.ts#SpaceMembersController.addMembers"
+      }
+    },
+    {
+      "id": "route-038",
+      "handlerId": "SpaceMembersController.removeMember",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/members/:targetUserId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.removeMember",
+      "issue": 30,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/members/members.controller.ts#SpaceMembersController.removeMember"
+      }
+    },
+    {
+      "id": "route-039",
+      "handlerId": "SpaceMembersController.updateMemberRole",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/spaces/:spaceId/members/:targetUserId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "{ role: string }" } },
+      "legacyController": "organizations/spaces/members/members.controller.ts#SpaceMembersController.updateMemberRole",
+      "issue": 30,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/members/members.controller.ts#SpaceMembersController.updateMemberRole"
+      }
+    },
+    {
+      "id": "route-040",
+      "handlerId": "OrganizationsSpacesStandardsController.getStandards",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandards",
+      "issue": 31,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandards"
+      }
+    },
+    {
+      "id": "route-041",
+      "handlerId": "OrganizationsSpacesStandardsController.createStandard",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      name: string;\n      description: string;\n      rules: CreateStandardRuleInput[];\n      scope?: string | null;\n      originSkill?: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.createStandard",
+      "issue": 31,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.createStandard"
+      }
+    },
+    {
+      "id": "route-042",
+      "handlerId": "OrganizationsSpacesStandardsController.getStandardById",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardById",
+      "issue": 31,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardById"
+      }
+    },
+    {
+      "id": "route-043",
+      "handlerId": "OrganizationsSpacesStandardsController.createStandardSamples",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/samples",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ samples: SampleInput[] }" }
+      },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.createStandardSamples",
+      "issue": 31,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.createStandardSamples"
+      }
+    },
+    {
+      "id": "route-044",
+      "handlerId": "OrganizationsSpacesStandardsController.updateStandard",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      name: string;\n      description: string;\n      rules: Array<{ id: RuleId; content: string }>;\n      scope?: string | null;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.updateStandard",
+      "issue": 32,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.updateStandard"
+      }
+    },
+    {
+      "id": "route-045",
+      "handlerId": "OrganizationsSpacesStandardsController.getStandardVersions",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId/versions",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardVersions",
+      "issue": 32,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardVersions"
+      }
+    },
+    {
+      "id": "route-046",
+      "handlerId": "OrganizationsSpacesStandardsController.getStandardLatestVersion",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId/latest-version",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardLatestVersion",
+      "issue": 32,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.getStandardLatestVersion"
+      }
+    },
+    {
+      "id": "route-047",
+      "handlerId": "OrganizationsSpacesStandardsController.deleteStandard",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.deleteStandard",
+      "issue": 33,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.deleteStandard"
+      }
+    },
+    {
+      "id": "route-048",
+      "handlerId": "OrganizationsSpacesStandardsController.deleteStandardsBatch",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ standardIds: StandardId[] }" }
+      },
+      "legacyController": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.deleteStandardsBatch",
+      "issue": 33,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/standards.controller.ts#OrganizationsSpacesStandardsController.deleteStandardsBatch"
+      }
+    },
+    {
+      "id": "route-049",
+      "handlerId": "OrganizationsSpacesStandardsRulesController.getRulesByStandardId",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.getRulesByStandardId",
+      "issue": 34,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.getRulesByStandardId"
+      }
+    },
+    {
+      "id": "route-050",
+      "handlerId": "OrganizationsSpacesStandardsRulesController.getRuleExamples",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.getRuleExamples",
+      "issue": 34,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.getRuleExamples"
+      }
+    },
+    {
+      "id": "route-051",
+      "handlerId": "OrganizationsSpacesStandardsRulesController.createRuleExample",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      lang: string;\n      positive: string;\n      negative: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.createRuleExample",
+      "issue": 34,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.createRuleExample"
+      }
+    },
+    {
+      "id": "route-052",
+      "handlerId": "OrganizationsSpacesStandardsRulesController.updateRuleExample",
+      "method": "PUT",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples/:exampleId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      lang?: string;\n      positive?: string;\n      negative?: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.updateRuleExample",
+      "issue": 34,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.updateRuleExample"
+      }
+    },
+    {
+      "id": "route-053",
+      "handlerId": "OrganizationsSpacesStandardsRulesController.deleteRuleExample",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples/:exampleId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.deleteRuleExample",
+      "issue": 34,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/standards/rules/rules.controller.ts#OrganizationsSpacesStandardsRulesController.deleteRuleExample"
+      }
+    },
+    {
+      "id": "route-054",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommands",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommands",
+      "issue": 35,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommands"
+      }
+    },
+    {
+      "id": "route-055",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommandById",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandById",
+      "issue": 35,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandById"
+      }
+    },
+    {
+      "id": "route-056",
+      "handlerId": "OrganizationsSpacesCommandsController.createCommand",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "Omit<\n      CommandVersion,\n      'id' | 'recipeId' | 'version' | 'author' | 'gitSha' | 'gitRepo'\n    > & { originSkill?: string }"
+        }
+      },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.createCommand",
+      "issue": 35,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.createCommand"
+      }
+    },
+    {
+      "id": "route-057",
+      "handlerId": "OrganizationsSpacesCommandsController.updateCommand",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      name: string;\n      content: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.updateCommand",
+      "issue": 35,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.updateCommand"
+      }
+    },
+    {
+      "id": "route-058",
+      "handlerId": "OrganizationsSpacesCommandsController.deleteCommandsBatch",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{ commandIds?: CommandId[]; recipeIds?: CommandId[] }"
+        }
+      },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommandsBatch",
+      "issue": 36,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommandsBatch"
+      }
+    },
+    {
+      "id": "route-059",
+      "handlerId": "OrganizationsSpacesCommandsController.deleteCommand",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommand",
+      "issue": 36,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommand"
+      }
+    },
+    {
+      "id": "route-060",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommandLatestVersion",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes/:id/latest-version",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandLatestVersion",
+      "issue": 36,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandLatestVersion"
+      }
+    },
+    {
+      "id": "route-061",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommandVersionsById",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/recipes/:id/versions",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandVersionsById",
+      "issue": 36,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandVersionsById"
+      }
+    },
+    {
+      "id": "route-062",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommands",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommands",
+      "issue": 37,
+      "aliasOf": "route-054",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommands"
+      }
+    },
+    {
+      "id": "route-063",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommandById",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandById",
+      "issue": 37,
+      "aliasOf": "route-055",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandById"
+      }
+    },
+    {
+      "id": "route-064",
+      "handlerId": "OrganizationsSpacesCommandsController.createCommand",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "Omit<\n      CommandVersion,\n      'id' | 'recipeId' | 'version' | 'author' | 'gitSha' | 'gitRepo'\n    > & { originSkill?: string }"
+        }
+      },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.createCommand",
+      "issue": 37,
+      "aliasOf": "route-056",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.createCommand"
+      }
+    },
+    {
+      "id": "route-065",
+      "handlerId": "OrganizationsSpacesCommandsController.updateCommand",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      name: string;\n      content: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.updateCommand",
+      "issue": 37,
+      "aliasOf": "route-057",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.updateCommand"
+      }
+    },
+    {
+      "id": "route-066",
+      "handlerId": "OrganizationsSpacesCommandsController.deleteCommandsBatch",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{ commandIds?: CommandId[]; recipeIds?: CommandId[] }"
+        }
+      },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommandsBatch",
+      "issue": 37,
+      "aliasOf": "route-058",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommandsBatch"
+      }
+    },
+    {
+      "id": "route-067",
+      "handlerId": "OrganizationsSpacesCommandsController.deleteCommand",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommand",
+      "issue": 37,
+      "aliasOf": "route-059",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.deleteCommand"
+      }
+    },
+    {
+      "id": "route-068",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommandLatestVersion",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands/:id/latest-version",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandLatestVersion",
+      "issue": 37,
+      "aliasOf": "route-060",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandLatestVersion"
+      }
+    },
+    {
+      "id": "route-069",
+      "handlerId": "OrganizationsSpacesCommandsController.getCommandVersionsById",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/commands/:id/versions",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandVersionsById",
+      "issue": 37,
+      "aliasOf": "route-061",
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/commands/commands.controller.ts#OrganizationsSpacesCommandsController.getCommandVersionsById"
+      }
+    },
+    {
+      "id": "route-070",
+      "handlerId": "OrganizationsSpacesSkillsController.getSkills",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkills",
+      "issue": 38,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkills"
+      }
+    },
+    {
+      "id": "route-071",
+      "handlerId": "OrganizationsSpacesSkillsController.getSkillWithFiles",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/:slug",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillWithFiles",
+      "issue": 38,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillWithFiles"
+      }
+    },
+    {
+      "id": "route-072",
+      "handlerId": "OrganizationsSpacesSkillsController.getSkillWithFilesById",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/:skillId/detail",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillWithFilesById",
+      "issue": 38,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillWithFilesById"
+      }
+    },
+    {
+      "id": "route-073",
+      "handlerId": "OrganizationsSpacesSkillsController.getSkillLatestVersion",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/:skillId/latest-version",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillLatestVersion",
+      "issue": 38,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillLatestVersion"
+      }
+    },
+    {
+      "id": "route-074",
+      "handlerId": "OrganizationsSpacesSkillsController.getSkillVersions",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/:skillId/versions",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillVersions",
+      "issue": 38,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.getSkillVersions"
+      }
+    },
+    {
+      "id": "route-075",
+      "handlerId": "OrganizationsSpacesSkillsController.uploadSkill",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/upload",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "unknown", "values": [] },
+        "contentTypes": { "state": "unknown", "values": [] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      files: UploadSkillFileInput[];\n      originSkill?: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.uploadSkill",
+      "issue": 39,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.uploadSkill"
+      }
+    },
+    {
+      "id": "route-076",
+      "handlerId": "OrganizationsSpacesSkillsController.updateSkillFile",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/:skillId/file",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ filePath: string; content: string }" }
+      },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.updateSkillFile",
+      "issue": 39,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.updateSkillFile"
+      }
+    },
+    {
+      "id": "route-077",
+      "handlerId": "OrganizationsSpacesSkillsController.downloadSkillZipForAgent",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/:skillId/download/:agent",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "unknown", "values": [] },
+        "contentTypes": { "state": "known", "values": ["application/zip"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.downloadSkillZipForAgent",
+      "issue": 40,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.downloadSkillZipForAgent"
+      }
+    },
+    {
+      "id": "route-078",
+      "handlerId": "OrganizationsSpacesSkillsController.deleteSkill",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/:skillId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.deleteSkill",
+      "issue": 40,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.deleteSkill"
+      }
+    },
+    {
+      "id": "route-079",
+      "handlerId": "OrganizationsSpacesSkillsController.deleteSkillsBatch",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/skills/delete",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "{ skillIds: SkillId[] }" } },
+      "legacyController": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.deleteSkillsBatch",
+      "issue": 40,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/skills/skills.controller.ts#OrganizationsSpacesSkillsController.deleteSkillsBatch"
+      }
+    },
+    {
+      "id": "route-080",
+      "handlerId": "OrganizationSkillsController.getDefaultSkills",
+      "method": "GET",
+      "path": "/organizations/:orgId/skills/default",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [
+          { "name": "cliVersion", "type": "string | undefined" },
+          { "name": "includeBeta", "type": "string | undefined" },
+          { "name": "agent", "type": "string | string[] | undefined" }
+        ],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/skills/skills.controller.ts#OrganizationSkillsController.getDefaultSkills",
+      "issue": 40,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/skills/skills.controller.ts#OrganizationSkillsController.getDefaultSkills"
+      }
+    },
+    {
+      "id": "route-081",
+      "handlerId": "OrganizationsSpacesPackagesController.getPackages",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackages",
+      "issue": 41,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackages"
+      }
+    },
+    {
+      "id": "route-082",
+      "handlerId": "OrganizationsSpacesPackagesController.getPackageSummaryBySlug",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages/summary/:slug",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackageSummaryBySlug",
+      "issue": 41,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackageSummaryBySlug"
+      }
+    },
+    {
+      "id": "route-083",
+      "handlerId": "OrganizationsSpacesPackagesController.getPackageById",
+      "method": "GET",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages/:packageId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackageById",
+      "issue": 41,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.getPackageById"
+      }
+    },
+    {
+      "id": "route-084",
+      "handlerId": "OrganizationsSpacesPackagesController.createPackage",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      name: string;\n      description: string;\n      commandIds?: CommandId[];\n      recipeIds?: CommandId[];\n      standardIds: StandardId[];\n      skillIds?: SkillId[];\n      originSkill?: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.createPackage",
+      "issue": 42,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.createPackage"
+      }
+    },
+    {
+      "id": "route-085",
+      "handlerId": "OrganizationsSpacesPackagesController.updatePackage",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages/:packageId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      name: string;\n      description: string;\n      commandIds?: CommandId[];\n      recipeIds?: CommandId[];\n      standardIds: StandardId[];\n      skillsIds?: SkillId[];\n    }"
+        }
+      },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.updatePackage",
+      "issue": 42,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.updatePackage"
+      }
+    },
+    {
+      "id": "route-086",
+      "handlerId": "OrganizationsSpacesPackagesController.deletePackage",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages/:packageId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.deletePackage",
+      "issue": 42,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.deletePackage"
+      }
+    },
+    {
+      "id": "route-087",
+      "handlerId": "OrganizationsSpacesPackagesController.deletePackagesBatch",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ packageIds: PackageId[] }" }
+      },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.deletePackagesBatch",
+      "issue": 42,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.deletePackagesBatch"
+      }
+    },
+    {
+      "id": "route-088",
+      "handlerId": "OrganizationsSpacesPackagesController.addArtefactsToPackage",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages/:packageId/add-artifacts",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "AddArtefactsToPackageCommand & { commandIds?: CommandId[] }"
+        }
+      },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.addArtefactsToPackage",
+      "issue": 43,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.addArtefactsToPackage"
+      }
+    },
+    {
+      "id": "route-089",
+      "handlerId": "OrganizationsSpacesPackagesController.removeArtefactsFromPackage",
+      "method": "POST",
+      "path": "/organizations/:orgId/spaces/:spaceId/packages/:packageId/remove-artifacts",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "RemoveArtefactsFromPackageCommand & { commandIds?: CommandId[] }"
+        }
+      },
+      "legacyController": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.removeArtefactsFromPackage",
+      "issue": 43,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/spaces/packages/packages.controller.ts#OrganizationsSpacesPackagesController.removeArtefactsFromPackage"
+      }
+    },
+    {
+      "id": "route-090",
+      "handlerId": "OrganizationsController.getOrganizationInfo",
+      "method": "GET",
+      "path": "/organizations/:orgId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getOrganizationInfo",
+      "issue": 44,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.getOrganizationInfo"
+      }
+    },
+    {
+      "id": "route-091",
+      "handlerId": "OrganizationsController.listPackages",
+      "method": "GET",
+      "path": "/organizations/:orgId/packages",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.listPackages",
+      "issue": 44,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.listPackages"
+      }
+    },
+    {
+      "id": "route-092",
+      "handlerId": "OrganizationsController.listUserSpaces",
+      "method": "GET",
+      "path": "/organizations/:orgId/user-spaces",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.listUserSpaces",
+      "issue": 44,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.listUserSpaces"
+      }
+    },
+    {
+      "id": "route-093",
+      "handlerId": "OrganizationsController.getPackageSummary",
+      "method": "GET",
+      "path": "/organizations/:orgId/packages/:slug",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getPackageSummary",
+      "issue": 44,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.getPackageSummary"
+      }
+    },
+    {
+      "id": "route-094",
+      "handlerId": "OrganizationsController.pullAllContent",
+      "method": "GET",
+      "path": "/organizations/:orgId/pull",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [
+          { "name": "packageSlug", "type": "string | string[]" },
+          { "name": "previousPackageSlug", "type": "string | string[]" },
+          { "name": "gitRemoteUrl", "type": "string" },
+          { "name": "gitBranch", "type": "string" },
+          { "name": "relativePath", "type": "string" },
+          { "name": "agent", "type": "string | string[]" },
+          { "name": "agentsConfigOverride", "type": "string" }
+        ],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.pullAllContent",
+      "issue": 45,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.pullAllContent"
+      }
+    },
+    {
+      "id": "route-095",
+      "handlerId": "OrganizationsController.getDeployedContent",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployed-content",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      packagesSlugs?: string[];\n      gitRemoteUrl: string;\n      gitBranch: string;\n      relativePath: string;\n      agents?: string[];\n    }"
+        }
+      },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getDeployedContent",
+      "issue": 45,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.getDeployedContent"
+      }
+    },
+    {
+      "id": "route-096",
+      "handlerId": "OrganizationsController.getContentByVersions",
+      "method": "POST",
+      "path": "/organizations/:orgId/content-by-versions",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      artifacts: ArtifactVersionEntry[];\n      agents?: string[];\n    }"
+        }
+      },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.getContentByVersions",
+      "issue": 45,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.getContentByVersions"
+      }
+    },
+    {
+      "id": "route-097",
+      "handlerId": "OrganizationsController.installPackages",
+      "method": "POST",
+      "path": "/organizations/:orgId/install",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      packagesSlugs: string[];\n      packmindLockFile: PackmindLockFile;\n      relativePath?: string;\n      agents?: string[];\n    }"
+        }
+      },
+      "legacyController": "organizations/organizations.controller.ts#OrganizationsController.installPackages",
+      "issue": 45,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/organizations.controller.ts#OrganizationsController.installPackages"
+      }
+    },
+    {
+      "id": "route-098",
+      "handlerId": "DeploymentsController.getDeploymentCommand",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/recipe/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentCommand",
+      "issue": 46,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentCommand"
+      }
+    },
+    {
+      "id": "route-099",
+      "handlerId": "DeploymentsController.getDeploymentCommand",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/command/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentCommand",
+      "issue": 46,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentCommand"
+      }
+    },
+    {
+      "id": "route-100",
+      "handlerId": "DeploymentsController.getDistributionsByCommandId",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/distributions/recipe/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByCommandId",
+      "issue": 46,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByCommandId"
+      }
+    },
+    {
+      "id": "route-101",
+      "handlerId": "DeploymentsController.getDistributionsByCommandId",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/distributions/command/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByCommandId",
+      "issue": 46,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByCommandId"
+      }
+    },
+    {
+      "id": "route-102",
+      "handlerId": "DeploymentsController.getDistributionsByStandardId",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/distributions/standard/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByStandardId",
+      "issue": 46,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsByStandardId"
+      }
+    },
+    {
+      "id": "route-103",
+      "handlerId": "DeploymentsController.getDistributionsBySkillId",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/distributions/skill/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsBySkillId",
+      "issue": 46,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDistributionsBySkillId"
+      }
+    },
+    {
+      "id": "route-104",
+      "handlerId": "DeploymentsController.getDeploymentsByPackageId",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/package/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentsByPackageId",
+      "issue": 47,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDeploymentsByPackageId"
+      }
+    },
+    {
+      "id": "route-105",
+      "handlerId": "DeploymentsController.publishCommands",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments/recipes/publish",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      targetIds: TargetId[];\n      commandVersionIds?: CommandVersionId[];\n      recipeVersionIds?: CommandVersionId[];\n    }"
+        }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishCommands",
+      "issue": 48,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishCommands"
+      }
+    },
+    {
+      "id": "route-106",
+      "handlerId": "DeploymentsController.publishCommands",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments/commands/publish",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      targetIds: TargetId[];\n      commandVersionIds?: CommandVersionId[];\n      recipeVersionIds?: CommandVersionId[];\n    }"
+        }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishCommands",
+      "issue": 48,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishCommands"
+      }
+    },
+    {
+      "id": "route-107",
+      "handlerId": "DeploymentsController.publishStandards",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments/standards/publish",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{ targetIds: TargetId[]; standardVersionIds: StandardVersionId[] }"
+        }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishStandards",
+      "issue": 48,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishStandards"
+      }
+    },
+    {
+      "id": "route-108",
+      "handlerId": "DeploymentsController.publishPackages",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments/packages/publish",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ targetIds: TargetId[]; packageIds: PackageId[] }" }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishPackages",
+      "issue": 48,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.publishPackages"
+      }
+    },
+    {
+      "id": "route-109",
+      "handlerId": "DeploymentsController.getRenderModeConfiguration",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/renderModeConfiguration",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getRenderModeConfiguration",
+      "issue": 49,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getRenderModeConfiguration"
+      }
+    },
+    {
+      "id": "route-110",
+      "handlerId": "DeploymentsController.updateRenderModeConfiguration",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments/renderModeConfiguration",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ activeRenderModes: RenderMode[] }" }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.updateRenderModeConfiguration",
+      "issue": 49,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.updateRenderModeConfiguration"
+      }
+    },
+    {
+      "id": "route-111",
+      "handlerId": "DeploymentsController.notifyDistribution",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      distributedPackages: string[];\n      gitRemoteUrl: string;\n      gitBranch: string;\n      relativePath: string;\n      agents?: CodingAgent[];\n    }"
+        }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.notifyDistribution",
+      "issue": 50,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.notifyDistribution"
+      }
+    },
+    {
+      "id": "route-112",
+      "handlerId": "DeploymentsController.notifyArtefactsDistribution",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments/notify-artifacts-distribution",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      gitRemoteUrl: string;\n      gitBranch: string;\n      relativePath: string;\n      packmindLockFile: PackmindLockFile;\n    }"
+        }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.notifyArtefactsDistribution",
+      "issue": 50,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.notifyArtefactsDistribution"
+      }
+    },
+    {
+      "id": "route-113",
+      "handlerId": "DeploymentsController.getDashboardKpi",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/dashboard/kpi",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [{ "name": "spaceId", "type": "SpaceId" }],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDashboardKpi",
+      "issue": 51,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDashboardKpi"
+      }
+    },
+    {
+      "id": "route-114",
+      "handlerId": "DeploymentsController.getDashboardNonLive",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/dashboard/non-live",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [{ "name": "spaceId", "type": "SpaceId" }],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDashboardNonLive",
+      "issue": 51,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getDashboardNonLive"
+      }
+    },
+    {
+      "id": "route-115",
+      "handlerId": "DeploymentsController.listDriftedPackagesByOrg",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/governance/drifted-packages",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.listDriftedPackagesByOrg",
+      "issue": 51,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.listDriftedPackagesByOrg"
+      }
+    },
+    {
+      "id": "route-116",
+      "handlerId": "DeploymentsController.getSpaceOverview",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/spaces/:spaceId/overview",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.getSpaceOverview",
+      "issue": 51,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.getSpaceOverview"
+      }
+    },
+    {
+      "id": "route-117",
+      "handlerId": "DeploymentsController.removePackageFromTargets",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/deployments/packages/:packageId/distributions",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ targetIds: TargetId[] }" }
+      },
+      "legacyController": "organizations/deployments/deployments.controller.ts#DeploymentsController.removePackageFromTargets",
+      "issue": 52,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/deployments.controller.ts#DeploymentsController.removePackageFromTargets"
+      }
+    },
+    {
+      "id": "route-118",
+      "handlerId": "TargetsController.getTargetsByOrganization",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/targets",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.getTargetsByOrganization",
+      "issue": 53,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/targets/targets.controller.ts#TargetsController.getTargetsByOrganization"
+      }
+    },
+    {
+      "id": "route-119",
+      "handlerId": "TargetsController.getTargetsByRepository",
+      "method": "GET",
+      "path": "/organizations/:orgId/deployments/targets/repository/:owner/:repo",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.getTargetsByRepository",
+      "issue": 53,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/targets/targets.controller.ts#TargetsController.getTargetsByRepository"
+      }
+    },
+    {
+      "id": "route-120",
+      "handlerId": "TargetsController.addTarget",
+      "method": "POST",
+      "path": "/organizations/:orgId/deployments/targets",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{ name: string; path: string; gitRepoId: GitRepoId }"
+        }
+      },
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.addTarget",
+      "issue": 53,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/targets/targets.controller.ts#TargetsController.addTarget"
+      }
+    },
+    {
+      "id": "route-121",
+      "handlerId": "TargetsController.updateTarget",
+      "method": "PATCH",
+      "path": "/organizations/:orgId/deployments/targets/:targetId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ name: string; path: string }" }
+      },
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.updateTarget",
+      "issue": 53,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/targets/targets.controller.ts#TargetsController.updateTarget"
+      }
+    },
+    {
+      "id": "route-122",
+      "handlerId": "TargetsController.deleteTarget",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/deployments/targets/:targetId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/deployments/targets/targets.controller.ts#TargetsController.deleteTarget",
+      "issue": 53,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/deployments/targets/targets.controller.ts#TargetsController.deleteTarget"
+      }
+    },
+    {
+      "id": "route-123",
+      "handlerId": "PluginsController.render",
+      "method": "POST",
+      "path": "/organizations/:orgId/plugins/render",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": {
+          "state": "present",
+          "type": "{\n      packageSlug: string;\n      mode: RenderPackageAsPluginMode;\n      pluginRoot: string;\n      pluginName: string;\n      gitRemoteUrl?: string;\n      gitBranch?: string;\n    }"
+        }
+      },
+      "legacyController": "organizations/plugins/plugins.controller.ts#PluginsController.render",
+      "issue": 54,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/plugins/plugins.controller.ts#PluginsController.render"
+      }
+    },
+    {
+      "id": "route-124",
+      "handlerId": "PluginsController.trackDeleted",
+      "method": "POST",
+      "path": "/organizations/:orgId/plugins/track-deleted",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ packageSlug: string; gitRemoteUrl?: string }" }
+      },
+      "legacyController": "organizations/plugins/plugins.controller.ts#PluginsController.trackDeleted",
+      "issue": 54,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/plugins/plugins.controller.ts#PluginsController.trackDeleted"
+      }
+    },
+    {
+      "id": "route-125",
+      "handlerId": "GitProvidersController.addGitProvider",
+      "method": "PUT",
+      "path": "/organizations/:orgId/git/providers",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "Omit<GitProvider, 'id'>" } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.addGitProvider",
+      "issue": 55,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.addGitProvider"
+      }
+    },
+    {
+      "id": "route-126",
+      "handlerId": "GitProvidersController.listProviders",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/providers",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.listProviders",
+      "issue": 55,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.listProviders"
+      }
+    },
+    {
+      "id": "route-127",
+      "handlerId": "GitProvidersController.updateGitProvider",
+      "method": "PUT",
+      "path": "/organizations/:orgId/git/providers/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "Partial<Omit<GitProvider, 'id'>>" }
+      },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.updateGitProvider",
+      "issue": 55,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.updateGitProvider"
+      }
+    },
+    {
+      "id": "route-128",
+      "handlerId": "GitProvidersController.deleteGitProvider",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/git/providers/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.deleteGitProvider",
+      "issue": 55,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.deleteGitProvider"
+      }
+    },
+    {
+      "id": "route-129",
+      "handlerId": "GitProvidersController.listAvailableRepos",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/providers/:id/available-repos",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [{ "name": "page", "type": "string" }],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.listAvailableRepos",
+      "issue": 56,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.listAvailableRepos"
+      }
+    },
+    {
+      "id": "route-130",
+      "handlerId": "GitProvidersController.checkProviderAuth",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/providers/:id/check-auth",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.checkProviderAuth",
+      "issue": 56,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.checkProviderAuth"
+      }
+    },
+    {
+      "id": "route-131",
+      "handlerId": "GitProvidersController.checkBranchExists",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/providers/:id/repos/:owner/:repo/branches/:branch/exists",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.checkBranchExists",
+      "issue": 56,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.checkBranchExists"
+      }
+    },
+    {
+      "id": "route-132",
+      "handlerId": "GitProvidersController.addRepositoryToProvider",
+      "method": "POST",
+      "path": "/organizations/:orgId/git/providers/:id/repositories",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "AddRepositoryDto" } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.addRepositoryToProvider",
+      "issue": 57,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.addRepositoryToProvider"
+      }
+    },
+    {
+      "id": "route-133",
+      "handlerId": "GitProvidersController.removeRepositoryFromProvider",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/git/providers/:providerId/repositories/:repositoryId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.removeRepositoryFromProvider",
+      "issue": 57,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.removeRepositoryFromProvider"
+      }
+    },
+    {
+      "id": "route-134",
+      "handlerId": "GitProvidersController.getGithubAppInstallUrl",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/providers/github/app/install-url",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [{ "name": "gitProviderId", "type": "GitProviderId" }],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppInstallUrl",
+      "issue": 58,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppInstallUrl"
+      }
+    },
+    {
+      "id": "route-135",
+      "handlerId": "GitProvidersController.completeGithubAppInstall",
+      "method": "POST",
+      "path": "/organizations/:orgId/git/providers/github/app/callback",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ installationId: number; state: string }" }
+      },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.completeGithubAppInstall",
+      "issue": 58,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.completeGithubAppInstall"
+      }
+    },
+    {
+      "id": "route-136",
+      "handlerId": "GitProvidersController.getGithubAppManifest",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/providers/github/app/manifest",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [{ "name": "githubOrg", "type": "string" }],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppManifest",
+      "issue": 59,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppManifest"
+      }
+    },
+    {
+      "id": "route-137",
+      "handlerId": "GitProvidersController.completeGithubAppManifest",
+      "method": "POST",
+      "path": "/organizations/:orgId/git/providers/github/app/manifest-callback",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "{ code: string; state: string }" }
+      },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.completeGithubAppManifest",
+      "issue": 59,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.completeGithubAppManifest"
+      }
+    },
+    {
+      "id": "route-138",
+      "handlerId": "GitProvidersController.getGithubAppStatus",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/providers/github/app/status",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppStatus",
+      "issue": 60,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.getGithubAppStatus"
+      }
+    },
+    {
+      "id": "route-139",
+      "handlerId": "GitProvidersController.revokeGithubApp",
+      "method": "DELETE",
+      "path": "/organizations/:orgId/git/providers/github/app",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [204] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.revokeGithubApp",
+      "issue": 60,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/providers/git-providers.controller.ts#GitProvidersController.revokeGithubApp"
+      }
+    },
+    {
+      "id": "route-140",
+      "handlerId": "GitRepositoriesController.getTrackedRepository",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/repositories/tracked-repository",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [
+          { "name": "owner", "type": "string" },
+          { "name": "repo", "type": "string" }
+        ],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getTrackedRepository",
+      "issue": 61,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getTrackedRepository"
+      }
+    },
+    {
+      "id": "route-141",
+      "handlerId": "GitRepositoriesController.setTrackedRepository",
+      "method": "POST",
+      "path": "/organizations/:orgId/git/repositories/tracked-repository",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "SetTrackedRepositoryDto" } },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.setTrackedRepository",
+      "issue": 61,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.setTrackedRepository"
+      }
+    },
+    {
+      "id": "route-142",
+      "handlerId": "GitRepositoriesController.updateTrackedBranch",
+      "method": "PUT",
+      "path": "/organizations/:orgId/git/repositories/tracked-repository",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "UpdateTrackedBranchDto" } },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.updateTrackedBranch",
+      "issue": 61,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.updateTrackedBranch"
+      }
+    },
+    {
+      "id": "route-143",
+      "handlerId": "GitRepositoriesController.addGitRepo",
+      "method": "POST",
+      "path": "/organizations/:orgId/git/repositories",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "AddGitRepoDto" } },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.addGitRepo",
+      "issue": 62,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.addGitRepo"
+      }
+    },
+    {
+      "id": "route-144",
+      "handlerId": "GitRepositoriesController.getOrganizationRepositories",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/repositories",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getOrganizationRepositories",
+      "issue": 62,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getOrganizationRepositories"
+      }
+    },
+    {
+      "id": "route-145",
+      "handlerId": "GitRepositoriesController.getRepositoryById",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/repositories/:id",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getRepositoryById",
+      "issue": 62,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getRepositoryById"
+      }
+    },
+    {
+      "id": "route-146",
+      "handlerId": "GitRepositoriesController.listReposByProvider",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/repositories/provider/:providerId",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.listReposByProvider",
+      "issue": 62,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.listReposByProvider"
+      }
+    },
+    {
+      "id": "route-147",
+      "handlerId": "GitRepositoriesController.getAvailableRemoteDirectories",
+      "method": "GET",
+      "path": "/organizations/:orgId/git/repositories/:id/available-remote-directories",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [{ "name": "path", "type": "string" }],
+        "body": { "state": "absent", "type": null }
+      },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getAvailableRemoteDirectories",
+      "issue": 62,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.getAvailableRemoteDirectories"
+      }
+    },
+    {
+      "id": "route-148",
+      "handlerId": "GitRepositoriesController.checkDirectoryExistence",
+      "method": "POST",
+      "path": "/organizations/:orgId/git/repositories/:id/check-directory-existence",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "CheckDirectoryExistenceDto" }
+      },
+      "legacyController": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.checkDirectoryExistence",
+      "issue": 62,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/git/repositories/git-repositories.controller.ts#GitRepositoriesController.checkDirectoryExistence"
+      }
+    },
+    {
+      "id": "route-149",
+      "handlerId": "LlmController.getAvailableProviders",
+      "method": "GET",
+      "path": "/organizations/:orgId/llm/providers",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.getAvailableProviders",
+      "issue": 63,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/llm/llm.controller.ts#LlmController.getAvailableProviders"
+      }
+    },
+    {
+      "id": "route-150",
+      "handlerId": "LlmController.getModels",
+      "method": "POST",
+      "path": "/organizations/:orgId/llm/get-models",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "PackmindCommandBody<GetModelsCommand>" }
+      },
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.getModels",
+      "issue": 63,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/llm/llm.controller.ts#LlmController.getModels"
+      }
+    },
+    {
+      "id": "route-151",
+      "handlerId": "LlmController.testConnection",
+      "method": "POST",
+      "path": "/organizations/:orgId/llm/test-connection",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "PackmindCommandBody<TestLLMConnectionCommand>" }
+      },
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.testConnection",
+      "issue": 63,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/llm/llm.controller.ts#LlmController.testConnection"
+      }
+    },
+    {
+      "id": "route-152",
+      "handlerId": "LlmController.saveConfiguration",
+      "method": "POST",
+      "path": "/organizations/:orgId/llm/configuration",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": {
+        "query": [],
+        "body": { "state": "present", "type": "PackmindCommandBody<SaveLLMConfigurationCommand>" }
+      },
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.saveConfiguration",
+      "issue": 64,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/llm/llm.controller.ts#LlmController.saveConfiguration"
+      }
+    },
+    {
+      "id": "route-153",
+      "handlerId": "LlmController.getConfiguration",
+      "method": "GET",
+      "path": "/organizations/:orgId/llm/configuration",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.getConfiguration",
+      "issue": 64,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/llm/llm.controller.ts#LlmController.getConfiguration"
+      }
+    },
+    {
+      "id": "route-154",
+      "handlerId": "LlmController.testSavedConfiguration",
+      "method": "POST",
+      "path": "/organizations/:orgId/llm/configuration/test",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [201] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "absent", "type": null } },
+      "legacyController": "organizations/llm/llm.controller.ts#LlmController.testSavedConfiguration",
+      "issue": 64,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/llm/llm.controller.ts#LlmController.testSavedConfiguration"
+      }
+    },
+    {
+      "id": "route-155",
+      "handlerId": "PlaybookController.apply",
+      "method": "POST",
+      "path": "/organizations/:orgId/playbook/apply",
+      "auth": {
+        "mode": "global-auth-guard",
+        "mechanisms": ["jwt-cookie", "api-key"],
+        "organizationGuard": true
+      },
+      "response": {
+        "statuses": { "state": "known", "values": [200] },
+        "contentTypes": { "state": "known", "values": ["application/json"] }
+      },
+      "request": { "query": [], "body": { "state": "present", "type": "ApplyPlaybookBody" } },
+      "legacyController": "organizations/playbook/playbook.controller.ts#PlaybookController.apply",
+      "issue": 65,
+      "aliasOf": null,
+      "evidence": {
+        "category": "oss",
+        "source": "organizations/playbook/playbook.controller.ts#PlaybookController.apply"
+      }
+    }
+  ],
+  "evidenceMatrix": {
+    "categories": [
+      { "id": "oss", "availability": "present", "routeCount": 155 },
+      { "id": "client-only", "availability": "absent", "routeCount": 0 },
+      { "id": "proprietary-unavailable", "availability": "absent", "routeCount": 0 }
+    ]
+  }
+}
