@@ -35,6 +35,7 @@ overrides:
 # Converted from package.json "pnpm".onlyBuiltDependencies (list) to the allowBuilds map form
 allowBuilds:
   bcrypt: true
+  better-sqlite3: true
   '@swc/core': true
   esbuild: true
   '@nestjs/core': true
@@ -61,3 +62,13 @@ publicHoistPattern:
   - '@types/*'
   - '*eslint*'
   - '*prettier*'
+minimumReleaseAgeExclude:
+  - '@biomejs/biome@2.5.6'
+  - '@biomejs/cli-darwin-arm64@2.5.6'
+  - '@biomejs/cli-darwin-x64@2.5.6'
+  - '@biomejs/cli-linux-arm64-musl@2.5.6'
+  - '@biomejs/cli-linux-arm64@2.5.6'
+  - '@biomejs/cli-linux-x64-musl@2.5.6'
+  - '@biomejs/cli-linux-x64@2.5.6'
+  - '@biomejs/cli-win32-arm64@2.5.6'
+  - '@biomejs/cli-win32-x64@2.5.6'
