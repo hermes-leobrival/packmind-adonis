@@ -1,0 +1,202 @@
+# Pinned from GitHub issues #20-#65 for ADONIS-001. One concrete route per line.
+#20
+GET /
+GET /healthcheck
+GET /sse/stream
+POST /sse/subscribe
+POST /sse/unsubscribe
+#21
+POST /auth/signup
+POST /auth/check-email-availability
+POST /auth/signin
+#22
+POST /auth/signout
+POST /auth/selectOrganization
+GET /auth/me
+PATCH /auth/profile
+#23
+GET /auth/validate-invitation/:token
+POST /auth/activate/:token
+#24
+POST /auth/forgot-password
+GET /auth/validate-password-reset/:token
+POST /auth/reset-password
+#25
+POST /auth/api-key/generate
+GET /auth/api-key/current
+POST /auth/cli-login-code
+POST /auth/cli-login-exchange
+#26
+GET /auth/social/providers
+GET /auth/social/authorize/:provider
+GET /auth/social/callback
+#27
+GET /organizations
+GET /organizations/by-name/:name
+POST /organizations
+PATCH /organizations/:orgId/name
+#28
+GET /organizations/:orgId/users/statuses
+GET /organizations/:orgId/users
+PATCH /organizations/:orgId/users/:userId/role
+POST /organizations/:orgId/users/invite
+DELETE /organizations/:orgId/users/:userId
+#29
+GET /organizations/:orgId/spaces
+GET /organizations/:orgId/spaces/:slug
+#30
+GET /organizations/:orgId/spaces/:spaceId/members
+POST /organizations/:orgId/spaces/:spaceId/members
+DELETE /organizations/:orgId/spaces/:spaceId/members/:targetUserId
+PATCH /organizations/:orgId/spaces/:spaceId/members/:targetUserId
+#31
+GET /organizations/:orgId/spaces/:spaceId/standards
+POST /organizations/:orgId/spaces/:spaceId/standards
+GET /organizations/:orgId/spaces/:spaceId/standards/:standardId
+POST /organizations/:orgId/spaces/:spaceId/standards/samples
+#32
+POST /organizations/:orgId/spaces/:spaceId/standards/:standardId
+GET /organizations/:orgId/spaces/:spaceId/standards/:standardId/versions
+GET /organizations/:orgId/spaces/:spaceId/standards/:standardId/latest-version
+#33
+DELETE /organizations/:orgId/spaces/:spaceId/standards/:standardId
+DELETE /organizations/:orgId/spaces/:spaceId/standards
+#34
+GET /organizations/:orgId/spaces/:spaceId/standards/:standardId/rules
+GET /organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples
+POST /organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples
+PUT /organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples/:exampleId
+DELETE /organizations/:orgId/spaces/:spaceId/standards/:standardId/rules/:ruleId/examples/:exampleId
+#35
+GET /organizations/:orgId/spaces/:spaceId/recipes
+GET /organizations/:orgId/spaces/:spaceId/recipes/:id
+POST /organizations/:orgId/spaces/:spaceId/recipes
+PATCH /organizations/:orgId/spaces/:spaceId/recipes/:id
+#36
+DELETE /organizations/:orgId/spaces/:spaceId/recipes
+DELETE /organizations/:orgId/spaces/:spaceId/recipes/:id
+GET /organizations/:orgId/spaces/:spaceId/recipes/:id/latest-version
+GET /organizations/:orgId/spaces/:spaceId/recipes/:id/versions
+#37
+GET /organizations/:orgId/spaces/:spaceId/commands
+GET /organizations/:orgId/spaces/:spaceId/commands/:id
+POST /organizations/:orgId/spaces/:spaceId/commands
+PATCH /organizations/:orgId/spaces/:spaceId/commands/:id
+DELETE /organizations/:orgId/spaces/:spaceId/commands
+DELETE /organizations/:orgId/spaces/:spaceId/commands/:id
+GET /organizations/:orgId/spaces/:spaceId/commands/:id/latest-version
+GET /organizations/:orgId/spaces/:spaceId/commands/:id/versions
+#38
+GET /organizations/:orgId/spaces/:spaceId/skills
+GET /organizations/:orgId/spaces/:spaceId/skills/:slug
+GET /organizations/:orgId/spaces/:spaceId/skills/:skillId/detail
+GET /organizations/:orgId/spaces/:spaceId/skills/:skillId/latest-version
+GET /organizations/:orgId/spaces/:spaceId/skills/:skillId/versions
+#39
+POST /organizations/:orgId/spaces/:spaceId/skills/upload
+PATCH /organizations/:orgId/spaces/:spaceId/skills/:skillId/file
+#40
+GET /organizations/:orgId/spaces/:spaceId/skills/:skillId/download/:agent
+DELETE /organizations/:orgId/spaces/:spaceId/skills/:skillId
+POST /organizations/:orgId/spaces/:spaceId/skills/delete
+GET /organizations/:orgId/skills/default
+#41
+GET /organizations/:orgId/spaces/:spaceId/packages
+GET /organizations/:orgId/spaces/:spaceId/packages/summary/:slug
+GET /organizations/:orgId/spaces/:spaceId/packages/:packageId
+#42
+POST /organizations/:orgId/spaces/:spaceId/packages
+PATCH /organizations/:orgId/spaces/:spaceId/packages/:packageId
+DELETE /organizations/:orgId/spaces/:spaceId/packages/:packageId
+DELETE /organizations/:orgId/spaces/:spaceId/packages
+#43
+POST /organizations/:orgId/spaces/:spaceId/packages/:packageId/add-artifacts
+POST /organizations/:orgId/spaces/:spaceId/packages/:packageId/remove-artifacts
+#44
+GET /organizations/:orgId
+GET /organizations/:orgId/packages
+GET /organizations/:orgId/user-spaces
+GET /organizations/:orgId/packages/:slug
+#45
+GET /organizations/:orgId/pull
+POST /organizations/:orgId/deployed-content
+POST /organizations/:orgId/content-by-versions
+POST /organizations/:orgId/install
+#46
+GET /organizations/:orgId/deployments/recipe/:id
+GET /organizations/:orgId/deployments/command/:id
+GET /organizations/:orgId/deployments/distributions/recipe/:id
+GET /organizations/:orgId/deployments/distributions/command/:id
+GET /organizations/:orgId/deployments/distributions/standard/:id
+GET /organizations/:orgId/deployments/distributions/skill/:id
+#47
+GET /organizations/:orgId/deployments/package/:id
+#48
+POST /organizations/:orgId/deployments/recipes/publish
+POST /organizations/:orgId/deployments/commands/publish
+POST /organizations/:orgId/deployments/standards/publish
+POST /organizations/:orgId/deployments/packages/publish
+#49
+GET /organizations/:orgId/deployments/renderModeConfiguration
+POST /organizations/:orgId/deployments/renderModeConfiguration
+#50
+POST /organizations/:orgId/deployments
+POST /organizations/:orgId/deployments/notify-artifacts-distribution
+#51
+GET /organizations/:orgId/deployments/dashboard/kpi
+GET /organizations/:orgId/deployments/dashboard/non-live
+GET /organizations/:orgId/deployments/governance/drifted-packages
+GET /organizations/:orgId/deployments/spaces/:spaceId/overview
+#52
+DELETE /organizations/:orgId/deployments/packages/:packageId/distributions
+#53
+GET /organizations/:orgId/deployments/targets
+GET /organizations/:orgId/deployments/targets/repository/:owner/:repo
+POST /organizations/:orgId/deployments/targets
+PATCH /organizations/:orgId/deployments/targets/:targetId
+DELETE /organizations/:orgId/deployments/targets/:targetId
+#54
+POST /organizations/:orgId/plugins/render
+POST /organizations/:orgId/plugins/track-deleted
+#55
+PUT /organizations/:orgId/git/providers
+GET /organizations/:orgId/git/providers
+PUT /organizations/:orgId/git/providers/:id
+DELETE /organizations/:orgId/git/providers/:id
+#56
+GET /organizations/:orgId/git/providers/:id/available-repos
+GET /organizations/:orgId/git/providers/:id/check-auth
+GET /organizations/:orgId/git/providers/:id/repos/:owner/:repo/branches/:branch/exists
+#57
+POST /organizations/:orgId/git/providers/:id/repositories
+DELETE /organizations/:orgId/git/providers/:providerId/repositories/:repositoryId
+#58
+GET /organizations/:orgId/git/providers/github/app/install-url
+POST /organizations/:orgId/git/providers/github/app/callback
+#59
+GET /organizations/:orgId/git/providers/github/app/manifest
+POST /organizations/:orgId/git/providers/github/app/manifest-callback
+#60
+GET /organizations/:orgId/git/providers/github/app/status
+DELETE /organizations/:orgId/git/providers/github/app
+#61
+GET /organizations/:orgId/git/repositories/tracked-repository
+POST /organizations/:orgId/git/repositories/tracked-repository
+PUT /organizations/:orgId/git/repositories/tracked-repository
+#62
+POST /organizations/:orgId/git/repositories
+GET /organizations/:orgId/git/repositories
+GET /organizations/:orgId/git/repositories/:id
+GET /organizations/:orgId/git/repositories/provider/:providerId
+GET /organizations/:orgId/git/repositories/:id/available-remote-directories
+POST /organizations/:orgId/git/repositories/:id/check-directory-existence
+#63
+GET /organizations/:orgId/llm/providers
+POST /organizations/:orgId/llm/get-models
+POST /organizations/:orgId/llm/test-connection
+#64
+POST /organizations/:orgId/llm/configuration
+GET /organizations/:orgId/llm/configuration
+POST /organizations/:orgId/llm/configuration/test
+#65
+POST /organizations/:orgId/playbook/apply
